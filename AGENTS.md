@@ -1,3 +1,5 @@
+> Generado desde el vault. No editar aquí; para cambiarlo, usa OrysLabsSystem.
+
 # AI Hub — Instrucciones para agentes
 
 > Este archivo es leído automáticamente por Claude Code al trabajar en este proyecto.
